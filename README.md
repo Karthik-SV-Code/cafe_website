@@ -1,6 +1,6 @@
 # Cafe Corner Enterprise (v6 Production Fluid Edition)
 
-Zero-dependency, **100% Pure Vegetarian** cafe ordering, **Table Services**, **Floor/Table Management**, **Light-Mode Kitchen Display System (KDS)**, **Held Bills Queue**, **Executive Admin Hub**, and **Print-Ready GST POS Billing** application.
+Zero-dependency, cafe ordering, **Table Services**, **Floor/Table Management**, **Light-Mode Kitchen Display System (KDS)**, **Held Bills Queue**, **Executive Admin Hub**, and **Print-Ready GST POS Billing** application.
 
 ## v6 Production Highlights
 - **Fluid Motion System (`css/core/fluid.css`)**: Added unified spring & cubic-bezier easing (`--ease-fluid`, `--ease-spring`), smooth page arrival transitions, silky modal/popup open/close choreography with backdrop blur, hover zoom on menu photography, animated toast/cart-item entry, and full `prefers-reduced-motion` support.
