@@ -1,0 +1,17 @@
+@media print {
+  .no-print, .app-header, .modal-backdrop, .toast-stack, .side-cart, .order-success-hero {
+    display: none !important;
+  }
+  body { background: #fff !important; color: #000 !important; margin: 0 !important; padding: 0 !important; }
+  .container { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+  .billing-grid { display: block !important; max-width: 100% !important; }
+  .card, .receipt-sheet {
+    border: none !important; box-shadow: none !important; padding: 0 !important;
+    border-top: none !important; background: #fff !important;
+  }
+  body[data-print-mode="thermal"] .receipt-sheet { width: 78mm !important; margin: 0 auto !important; font-size: 11px !important; }
+  body[data-print-mode="a4"] .receipt-sheet { width: 100% !important; max-width: 190mm !important; margin: 0 auto !important; font-size: 13px !important; }
+  body[data-print-mode="kot"] .totals-section,
+  body[data-print-mode="kot"] .price-col,
+  body[data-print-mode="kot"] .payment-pill-bar { display: none !important; }
+}

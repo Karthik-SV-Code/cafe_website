@@ -1,0 +1,15 @@
+.veg-mark {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 16px; height: 16px; border: 1.5px solid var(--veg); border-radius: 3px; flex-shrink: 0;
+}
+.veg-mark::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--veg); }
+.badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+  background: var(--surface-alt); color: var(--muted);
+}
+.badge-veg { background: var(--veg-bg); color: var(--veg); }
+.badge-warn { background: var(--warning-bg); color: var(--warning); }
+.badge-info { background: var(--info-bg); color: var(--info); }
+.badge-danger { background: var(--danger-bg); color: var(--danger); }
+.badge-primary { background: var(--primary-soft); color: var(--primary); }

@@ -1,0 +1,103 @@
+/* Cafe Corner Enterprise v8 — Crisp, Blur-Free Fluid Motion System */
+:root {
+  --ease-fluid: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 150ms;
+  --dur-med: 240ms;
+  --dur-slow: 360ms;
+}
+
+/* Crisp page arrival (no lingering transform so text stays razor-sharp) */
+main.container {
+  animation: cc-page-in var(--dur-med) var(--ease-fluid) both;
+}
+@keyframes cc-page-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Sharp interactive surfaces (no will-change raster blur) */
+.btn, .icon-btn, .nav-link, .tab-chip, .chip-btn, .mode-btn, .menu-card, .kot-ticket, .card {
+  transition:
+    box-shadow var(--dur-fast) var(--ease-fluid),
+    background-color var(--dur-fast) var(--ease-fluid),
+    border-color var(--dur-fast) var(--ease-fluid),
+    color var(--dur-fast) var(--ease-fluid),
+    opacity var(--dur-fast) var(--ease-fluid);
+}
+.btn:active:not(:disabled), .icon-btn:active:not(:disabled), .chip-btn:active:not(:disabled), .tab-chip:active:not(:disabled) {
+  opacity: 0.88;
+}
+.menu-card:hover {
+  box-shadow: 0 12px 28px rgba(26, 23, 21, 0.10);
+  border-color: rgba(203, 32, 45, 0.25);
+}
+.menu-art img {
+  transition: transform 380ms var(--ease-fluid);
+}
+.menu-card:hover .menu-art img {
+  transform: scale(1.04);
+}
+
+/* Crisp Popups / Modals — NO backdrop-filter blur anywhere */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(26, 23, 21, 0.56);
+  opacity: 0;
+  transition: opacity var(--dur-fast) var(--ease-fluid);
+}
+.modal-backdrop.open {
+  display: flex;
+  opacity: 1;
+}
+.modal-card {
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 24px 60px rgba(26, 23, 21, 0.22);
+}
+
+/* Crisp UPI QR Card */
+.qr-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 16px;
+  border: 1.5px solid rgba(203, 32, 45, 0.24);
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(26, 23, 21, 0.06);
+}
+.qr-box svg {
+  flex-shrink: 0;
+  border-radius: 8px;
+  padding: 6px;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+}
+
+/* Crisp Toasts */
+.toast {
+  animation: cc-toast-in var(--dur-med) var(--ease-spring) both;
+}
+@keyframes cc-toast-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

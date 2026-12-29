@@ -1,0 +1,10 @@
+.orders-list { display: flex; flex-direction: column; gap: 14px; }
+.order-card { display: flex; flex-direction: column; gap: 12px; }
+.order-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: center; }
+.progress-track { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.progress-step {
+  text-align: center; padding: 6px; border-radius: var(--radius-sm);
+  font-size: 0.76rem; font-weight: 700; background: var(--surface-alt); color: var(--muted);
+}
+.progress-step.done { background: var(--veg-bg); color: var(--veg); }
+.progress-step.current { background: var(--primary-soft); color: var(--primary); border: 1px solid var(--primary); }

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Cafe Corner Enterprise</title>
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="stylesheet" href="../css/core/tokens.css" />
+  <link rel="stylesheet" href="../css/core/reset.css" />
+  <link rel="stylesheet" href="../css/core/layout.css" />
+  <link rel="stylesheet" href="../css/core/fluid.css" />
+  <link rel="stylesheet" href="../css/components/badges.css" />
+  <link rel="stylesheet" href="../css/components/modal.css" />
+  <link rel="stylesheet" href="../css/components/toast.css" />
+  <link rel="stylesheet" href="../css/pages/menu.css" />
+</head>
+<body>
+  <header class="app-header no-print" id="app-header"></header>
+  <main class="container">
+    <div id="table-banner-slot"></div>
+    <div class="menu-layout">
+      <section>
+        <div class="menu-toolbar">
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+            <input id="menu-search" type="search" placeholder="Search dishes, coffee, Jain options... (Press /)" aria-label="Search menu" />
+          </div>
+          <select id="menu-sort" class="sort-select" aria-label="Sort menu">
+            <option value="recommended">Recommended</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+        <div id="category-tabs" class="chip-strip"></div>
+        <div id="tag-filters" class="chip-strip"></div>
+        <div id="menu-grid" class="menu-grid"></div>
+      </section>
+
+      <aside class="side-cart" aria-label="Live Cart">
+        <div class="side-cart-head">
+          <strong style="font-size:1rem">Your Order</strong>
+          <button type="button" class="btn btn-sm btn-secondary" id="clear-cart-btn">Clear</button>
+        </div>
+        <div class="side-cart-body" id="cart-items-list"></div>
+        <div class="side-cart-foot">
+          <div style="display:flex;justify-content:space-between;margin-bottom:10px;font-weight:800;font-size:1.05rem">
+            <span>Subtotal</span><span id="cart-subtotal">₹0.00</span>
+          </div>
+          <button type="button" class="btn btn-primary" id="proceed-billing-btn" style="width:100%">Proceed to Billing →</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="item-custom-modal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head"><h3 id="modal-item-title">Customize</h3><button class="icon-btn" id="modal-close-btn">✕</button></div>
+      <div class="modal-body" id="modal-item-body"></div>
+      <div class="modal-foot"><span class="price-tag" id="modal-live-price">₹0</span><button class="btn btn-primary" id="modal-add-btn">Add to Cart</button></div>
+    </div>
+  </div>
+
+  <script src="../js/core/error-boundary.js"></script>
+  <script src="../js/core/config.js"></script>
+  <script src="../js/core/money.js"></script>
+  <script src="../js/core/validators.js"></script>
+  <script src="../js/data/seed.js"></script>
+  <script src="../js/core/store.js"></script>
+  <script src="../js/components/toast.js"></script>
+  <script src="../js/components/qr-svg.js"></script>
+  <script src="../js/components/held-bills-drawer.js"></script>
+  <script src="../js/components/quick-actions.js"></script>
+  <script src="../js/components/navbar.js"></script>
+  <script src="../js/components/item-modal.js"></script>
+  <script src="../js/pages/cart.js"></script>
+  <script src="../js/pages/menu.js"></script>
+</body>
+</html>

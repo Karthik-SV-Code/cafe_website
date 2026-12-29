@@ -1,0 +1,10 @@
+{
+  "name": "Cafe Corner Enterprise",
+  "short_name": "Cafe Corner",
+  "description": "100% Pure Vegetarian Cafe Ordering, Table Management, KDS & GST POS Billing",
+  "start_url": "./pages/menu.html",
+  "display": "standalone",
+  "background_color": "#F7F6F2",
+  "theme_color": "#CB202D",
+  "icons": []
+}

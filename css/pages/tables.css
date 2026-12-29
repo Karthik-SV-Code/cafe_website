@@ -1,0 +1,14 @@
+.zone-section { margin-bottom: 24px; }
+.zone-title { margin: 0 0 12px; font-size: 1.05rem; display: flex; align-items: center; gap: 8px; }
+.tables-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.table-card {
+  background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius-md);
+  padding: 14px; display: flex; flex-direction: column; gap: 10px;
+}
+.table-card.available { border-color: var(--veg); }
+.table-card.occupied { border-color: var(--primary); background: var(--primary-soft); }
+.table-card.bill-requested { border-color: var(--warning); background: var(--warning-bg); }
+.table-card.cleaning { border-color: var(--info); background: var(--info-bg); }
+.table-top { display: flex; justify-content: space-between; align-items: center; }
+.table-name { font-weight: 800; font-size: 1.1rem; }
+.table-actions { display: flex; flex-wrap: wrap; gap: 6px; }
