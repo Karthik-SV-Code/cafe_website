@@ -1,4 +1,4 @@
-# Cafe Corner Enterprise (v6 Production Fluid Edition)
+# Cafe Corner Enterprise
 
 Zero-dependency, cafe ordering, **Table Services**, **Floor/Table Management**, **Light-Mode Kitchen Display System (KDS)**, **Held Bills Queue**, **Executive Admin Hub**, and **Print-Ready GST POS Billing** application.
 
